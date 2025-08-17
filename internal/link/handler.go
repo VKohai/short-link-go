@@ -3,15 +3,16 @@ package link
 import (
 	"context"
 	"fmt"
-	"go/adv-demo/configs"
-	"go/adv-demo/pkg/event"
-	"go/adv-demo/pkg/jwt"
-	"go/adv-demo/pkg/middleware"
-	"go/adv-demo/pkg/req"
-	"go/adv-demo/pkg/res"
 	"net/http"
 	"strconv"
 	"time"
+
+	"github.com/vkohai/short-link/configs"
+	"github.com/vkohai/short-link/pkg/event"
+	"github.com/vkohai/short-link/pkg/jwt"
+	"github.com/vkohai/short-link/pkg/middleware"
+	"github.com/vkohai/short-link/pkg/req"
+	"github.com/vkohai/short-link/pkg/res"
 
 	"gorm.io/gorm"
 )

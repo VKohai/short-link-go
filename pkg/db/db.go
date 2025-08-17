@@ -1,7 +1,7 @@
 package db
 
 import (
-	"go/adv-demo/configs"
+	"github.com/vkohai/short-link/configs"
 
 	"gorm.io/driver/postgres"
 	"gorm.io/gorm"

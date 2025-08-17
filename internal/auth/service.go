@@ -2,7 +2,8 @@ package auth
 
 import (
 	"errors"
-	"go/adv-demo/pkg/jwt"
+
+	"github.com/vkohai/short-link/pkg/jwt"
 
 	"golang.org/x/crypto/bcrypt"
 )

@@ -1,9 +1,10 @@
 package statistic
 
 import (
-	"go/adv-demo/pkg/res"
 	"net/http"
 	"time"
+
+	"github.com/vkohai/short-link/pkg/res"
 )
 
 type HadnlerDeps struct {

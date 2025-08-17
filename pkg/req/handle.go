@@ -1,8 +1,9 @@
 package req
 
 import (
-	"go/adv-demo/pkg/res"
 	"net/http"
+
+	"github.com/vkohai/short-link/pkg/res"
 )
 
 func HandleBody[T any](w *http.ResponseWriter, r *http.Request) (*T, error) {

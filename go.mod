@@ -1,4 +1,4 @@
-module go/adv-demo
+module github.com/vkohai/short-link
 
 go 1.23.4
 

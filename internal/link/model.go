@@ -1,8 +1,9 @@
 package link
 
 import (
-	"go/adv-demo/internal/statistic"
 	"math/rand"
+
+	"github.com/vkohai/short-link/internal/statistic"
 
 	"gorm.io/gorm"
 )

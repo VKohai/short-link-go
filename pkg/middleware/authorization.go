@@ -3,10 +3,11 @@ package middleware
 import (
 	"context"
 	"fmt"
-	"go/adv-demo/configs"
-	"go/adv-demo/pkg/jwt"
 	"net/http"
 	"strings"
+
+	"github.com/vkohai/short-link/configs"
+	"github.com/vkohai/short-link/pkg/jwt"
 )
 
 type contextKey string

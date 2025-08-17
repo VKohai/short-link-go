@@ -1,10 +1,11 @@
 package auth
 
 import (
-	"go/adv-demo/configs"
-	"go/adv-demo/pkg/req"
-	"go/adv-demo/pkg/res"
 	"net/http"
+
+	"github.com/vkohai/short-link/configs"
+	"github.com/vkohai/short-link/pkg/req"
+	"github.com/vkohai/short-link/pkg/res"
 )
 
 type AuthHandlerDeps struct {

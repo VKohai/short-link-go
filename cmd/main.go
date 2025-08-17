@@ -2,15 +2,16 @@ package main
 
 import (
 	"fmt"
-	"go/adv-demo/configs"
-	"go/adv-demo/internal/auth"
-	"go/adv-demo/internal/link"
-	"go/adv-demo/internal/statistic"
-	"go/adv-demo/pkg/db"
-	"go/adv-demo/pkg/event"
-	"go/adv-demo/pkg/jwt"
-	"go/adv-demo/pkg/middleware"
 	"net/http"
+
+	"github.com/vkohai/short-link/configs"
+	"github.com/vkohai/short-link/internal/auth"
+	"github.com/vkohai/short-link/internal/link"
+	"github.com/vkohai/short-link/internal/statistic"
+	"github.com/vkohai/short-link/pkg/db"
+	"github.com/vkohai/short-link/pkg/event"
+	"github.com/vkohai/short-link/pkg/jwt"
+	"github.com/vkohai/short-link/pkg/middleware"
 )
 
 func main() {

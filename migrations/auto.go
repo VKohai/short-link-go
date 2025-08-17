@@ -1,10 +1,11 @@
 package main
 
 import (
-	"go/adv-demo/internal/auth"
-	"go/adv-demo/internal/link"
-	"go/adv-demo/internal/statistic"
 	"os"
+
+	"github.com/vkohai/short-link/internal/auth"
+	"github.com/vkohai/short-link/internal/link"
+	"github.com/vkohai/short-link/internal/statistic"
 
 	"github.com/joho/godotenv"
 	"gorm.io/driver/postgres"

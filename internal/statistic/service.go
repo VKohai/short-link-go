@@ -1,9 +1,10 @@
 package statistic
 
 import (
-	"go/adv-demo/pkg/di"
-	"go/adv-demo/pkg/event"
 	"log"
+
+	"github.com/vkohai/short-link/pkg/di"
+	"github.com/vkohai/short-link/pkg/event"
 )
 
 type Service struct {

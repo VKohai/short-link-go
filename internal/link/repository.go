@@ -1,7 +1,7 @@
 package link
 
 import (
-	"go/adv-demo/pkg/db"
+	"github.com/vkohai/short-link/pkg/db"
 
 	"gorm.io/gorm"
 	"gorm.io/gorm/clause"

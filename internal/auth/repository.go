@@ -1,7 +1,7 @@
 package auth
 
 import (
-	"go/adv-demo/pkg/db"
+	"github.com/vkohai/short-link/pkg/db"
 )
 
 type AuthUserRepository struct {

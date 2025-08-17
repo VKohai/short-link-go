@@ -1,8 +1,9 @@
 package statistic
 
 import (
-	"go/adv-demo/pkg/db"
 	"time"
+
+	"github.com/vkohai/short-link/pkg/db"
 
 	"gorm.io/datatypes"
 )
